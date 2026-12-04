@@ -12,7 +12,7 @@ My experience spans complex global programs across Salesforce/CRM, AI and autono
 
 ### Career Portfolio at a Glance
 
-**2005–2014:** Technology Sales (Tech Sales), Programmer and Software Developer experience, spanning computer software and hardware sales, programming, software development, enterprise technology, infrastructure, operations and program delivery. This period established the commercial and technical foundation for my subsequent large-scale transformation leadership.
+**2005–2014:** Began my career in tech sales, specializing in hardware and software solutions, before expanding into roles as a programmer and software developer. My journey into enterprise infrastructure, operations and program delivery laid the foundation for leading large-scale digital transformations.
 
 **2015–2017:** Asset and risk management, enterprise data, governance and technology-roadmap initiatives, including State Farm asset/risk inventory work and ExxonMobil corporate emissions/data reporting scheduling.
 
