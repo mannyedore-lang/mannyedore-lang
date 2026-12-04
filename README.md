@@ -12,13 +12,13 @@ My experience spans complex global programs across Salesforce/CRM, AI and autono
 
 ### Career Portfolio at a Glance
 
-**2005–2014:** Began my career in tech sales, specializing in hardware and software solutions, before expanding into roles as a programmer and software developer. My journey into enterprise infrastructure, operations and program delivery laid the foundation for leading large-scale digital transformations.
+**2005–2014:** I started as a programmer, writing and testing code, then became a software developer, building applications around business needs. From there, I moved into tech sales, helping customers choose hardware and software solutions. That combination of engineering and customer-facing work led me into enterprise infrastructure and operations, where I took on project and program delivery.
 
-**2015–2017:** Asset and risk management, enterprise data, governance and technology-roadmap initiatives, including State Farm asset/risk inventory work and ExxonMobil corporate emissions/data reporting scheduling.
+**2015–2017:** I applied Agile and Scrum practices as my work expanded into enterprise data, governance, and technology roadmaps. At State Farm, I helped build an asset and risk inventory and roadmap. At ExxonMobil, I coordinated the schedule for corporate emissions and data reporting.
 
-**2018–2022:** Salesforce and CRM transformation, global delivery, M&A data migration, Experience Cloud, Field Service, integration, localization and enterprise Agile programs—including JLL, CBRE / Trammell Crow integration work, Entergy and other enterprise environments.
+**2018–2022:** I moved into global Salesforce and CRM transformation, leading Agile programs across Experience Cloud, Field Service, and enterprise integrations. My work included M&A data migration, global rollout, and localization for JLL and the CBRE / Trammell Crow integration, along with multi-cloud delivery at Entergy.
 
-**2023–2026:** AI-enabled transformation, Agentforce, autonomous workflows, cybersecurity/CMMC, refinery technology, enterprise PMO/portfolio analytics, financial-services technology, grid automation, Gartner Consulting Executive, and global program leadership.
+**2023–2026:** I took on global program leadership and Gartner Consulting Executive work across AI-enabled transformation, cybersecurity, and enterprise technology. My portfolio included Agentforce and autonomous workflows, CMMC readiness, refinery systems, enterprise PMO and portfolio analytics, financial-services technology, and grid automation.
 
 ## Salesforce Development, AI & Program Leadership
 
