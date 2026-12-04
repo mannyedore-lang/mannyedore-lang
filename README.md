@@ -8,13 +8,13 @@ Technology Executive | Technical Program Manager | Salesforce & AI Transformatio
 
 This GitHub is a curated executive technology portfolio documenting selected programs, transformation initiatives, delivery frameworks and technical case studies from a 21+ year professional career. It is designed to show the progression of my work across enterprise technology—not the age of this GitHub account.
 
-My experience spans complex global programs across Salesforce/CRM, AI and autonomous automation, financial services and wealth management, refinery and energy technology, sustainability data, cybersecurity, cloud, industrial technology, grid automation, enterprise platforms and digital operations.
+My experience spans complex global programs across CRM (including Salesforce), ERP, AI and autonomous automation, financial services and wealth management, refinery and energy technology, sustainability data, cybersecurity, cloud, industrial technology, grid automation, enterprise platforms and digital operations.
 
 ### Career Portfolio at a Glance
 
 **2005–2014:** I started as a programmer, writing and testing code, then became a software developer, building applications around business needs. From there, I moved into tech sales, helping customers choose hardware and software solutions. That combination of engineering and customer-facing work led me into enterprise infrastructure and operations, where I took on project and program delivery.
 
-**2015–2017:** I applied Agile and Scrum practices as my work expanded into enterprise data, governance, and technology roadmaps. At State Farm, I helped build an asset and risk inventory and roadmap. At ExxonMobil, I coordinated the schedule for corporate emissions and data reporting.
+**2015–2017:** I expanded into business analysis and product ownership, applying Agile and Scrum to translate stakeholder needs into requirements and delivery priorities across enterprise data, governance, and technology roadmaps. At State Farm, I helped build an asset and risk inventory and roadmap. At ExxonMobil, I coordinated the schedule for corporate emissions and data reporting.
 
 **2018–2022:** I moved into global Salesforce and CRM transformation, leading Agile programs across Experience Cloud, Field Service, and enterprise integrations. My work included M&A data migration, global rollout, and localization for JLL and the CBRE / Trammell Crow integration, along with multi-cloud delivery at Entergy.
 
@@ -114,6 +114,10 @@ Managed oil-and-gas equipment, materials and project-delivery workstreams from d
 ### <img src="https://www.google.com/s2/favicons?domain=entergy.com&amp;sz=128" alt="Entergy logo" width="28" height="28"> Entergy / ComTec — Agile Salesforce Multi-Cloud Delivery
 
 Led end-to-end Agile delivery across Service Cloud, Experience / Community Cloud and Marketing Cloud in a large-scale customer environment. Responsibilities included translating business objectives into epics/features/user stories; grooming and refining 2,500+ user stories; acceptance criteria and dependency sequencing; sprint ceremonies; coordination of onshore/offshore developers, architects, QA, integration teams, product owners and SMEs; SIT/UAT; defect triage; release/cutover; stabilization; and executive delivery KPIs.
+
+### Safelite / Belron — Salesforce Field Service and Back-End Integration
+
+Supported Salesforce Field Service delivery for Safelite / Belron, connecting service workflows with Oracle and SAP back-end systems. The work included coordinating integration requirements, data flows, testing, and release readiness across business and technical teams.
 
 ### <img src="https://www.google.com/s2/favicons?domain=jll.com&amp;sz=128" alt="JLL logo" width="28" height="28"> JLL — Global Salesforce, M&A Data Migration & Localization
 
